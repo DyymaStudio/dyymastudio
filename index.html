@@ -154,11 +154,18 @@ h1 {
     display: inline-block;
 }
 
-.latest-news-section, .era2-countdown-section {
+.latest-news-section {
     max-width: 900px;
     margin: 10px auto 0;
     padding: 0 20px 50px;
     text-align: left;
+}
+
+.era2-countdown-section {
+    max-width: 900px;
+    margin: 10px auto 0;
+    padding: 0 20px 50px;
+    text-align: center;
 }
 
 .latest-news-header-title {
@@ -185,6 +192,7 @@ h1 {
     padding: 10px;
     cursor: pointer;
     transition: 0.25s;
+    text-align: left;
 }
 
 .latest-news-card:hover {
@@ -221,45 +229,11 @@ h1 {
     margin-top: 4px;
 }
 
-/* COUNTDOWN */
+/* ERA 2 SECTION */
 .era2-title { color: #d93b30; }
 
-.era2-countdown-box {
-    display: flex;
-    justify-content: center;
-    gap: 14px;
-    flex-wrap: wrap;
-    margin-top: 22px;
-}
-
-.era2-countdown-item {
-    background: linear-gradient(to bottom, #111, #090909);
-    border: 1px solid rgba(255,255,255,0.06);
-    min-width: 110px;
-    padding: 18px 14px;
-    position: relative;
-}
-
-.era2-countdown-item::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 2px;
-    background: #d93b30;
-}
-
-.era2-countdown-item span {
-    display: block;
-    font-size: 34px;
-    font-weight: 800;
-}
-
-.era2-countdown-item small {
-    font-size: 10px;
-    color: #888;
-    text-transform: uppercase;
+.tba-status {
+    margin-top: 15px;
 }
 
 #moreInfo {
@@ -311,17 +285,11 @@ The most recent announcements and updates from DyymaStudio and Angelica's Chaoti
 </section>
 
 <section class="era2-countdown-section">
-<div class="latest-news-header-title era2-title">ERA II BEGINS IN:</div>
-<p class="latest-news-header-subtitle">
-The next era of Angelica's Chaotic Hardcore School begins soon.
-</p>
-
-<div class="era2-countdown-box">
-<div class="era2-countdown-item"><span id="era2-days">00</span><small>Days</small></div>
-<div class="era2-countdown-item"><span id="era2-hours">00</span><small>Hours</small></div>
-<div class="era2-countdown-item"><span id="era2-minutes">00</span><small>Minutes</small></div>
-<div class="era2-countdown-item"><span id="era2-seconds">00</span><small>Seconds</small></div>
-</div>
+    <div class="latest-news-header-title era2-title">ERA II BEGINS IN:</div>
+    <div class="latest-news-header-title tba-status">TO BE ANNOUNCED</div>
+    <p class="latest-news-header-subtitle">
+        Further information regarding the next era of Angelica's Chaotic Hardcore School will be announced at a later date.
+    </p>
 </section>
 
 </div>
@@ -356,20 +324,21 @@ function changeSlide() {
 setInterval(changeSlide, 6500);
 
 const latestNewsData = [
-{title:"ACHSR v.2.0 is Now Set to Launch September 8, 2026",imageIcon:"news_13.png",date:"June 26, 2026",topic:"ACHSR",index:0},    
-{title:"ACHSR 5th Anniversary | Finale of Era 1",imageIcon:"news_12.png",date:"June 8, 2026",topic:"ACHSR",index:1},
-{title:"V.2.0.0 Experimental-3 Releasing May 16th",imageIcon:"news_11.png",date:"May 4, 2026",topic:"ACHSR",index:2},
-{title:"V.2.0.0 Experimental-2 Releasing March 28th",imageIcon:"news_10.png",date:"March 16, 2026",topic:"ACHSR",index:3},
-{title:"V.2.0.0 Experimental-1 Releasing January 31st",imageIcon:"news_9.png",date:"January 19, 2026",topic:"ACHSR",index:4},
-{title:"Happy New Year from DyymaStudio!",imageIcon:"news_8.png",date:"January 1, 2026",topic:"DyymaStudio",index:5},
-{title:"A Message From DyymaStudio",imageIcon:"news_7.png",date:"November 17, 2025",topic:"DyymaStudio",index:6},
-{title:"v.1.4.0 is Now Coming on July 5th!",imageIcon:"news_6.png",date:"June 28, 2025",topic:"ACHSR",index:7},
-{title:"v1.4.0 is Coming on July 12th!",imageIcon:"news_5.png",date:"May 23, 2025",topic:"ACHSR",index:8},
-{title:"V.1.4.0 Coming Early this Summer",imageIcon:"news_4.png",date:"May 2, 2025",topic:"ACHSR",index:9},
-{title:"v.1.3.0 Trailer Coming Soon",imageIcon:"news_3.png",date:"April 7, 2025",topic:"ACHSR",index:10},
-{title:"A Message From DyymaStudio",imageIcon:"news_2.png",date:"April 4, 2025",topic:"ACHSR",index:11},
-{title:"ACHSR v.1.3.0 Arrives on May 11th",imageIcon:"news_1.png",date:"March 3, 2025",topic:"ACHSR",index:12},
-{title:"Welcome to DyymaStudio Website!",imageIcon:"news_0.png",date:"February 19, 2025",topic:"DyymaStudio",index:13}
+{title:"A message from DyymaStudio",imageIcon:"news_14.png",date:"August 31, 2026",topic:"ACHSR",index:0},  
+{title:"ACHSR v.2.0 is Now Set to Launch September 8, 2026",imageIcon:"news_13.png",date:"June 26, 2026",topic:"ACHSR",index:1},    
+{title:"ACHSR 5th Anniversary | Finale of Era 1",imageIcon:"news_12.png",date:"June 8, 2026",topic:"ACHSR",index:2},
+{title:"V.2.0.0 Experimental-3 Releasing May 16th",imageIcon:"news_11.png",date:"May 4, 2026",topic:"ACHSR",index:3},
+{title:"V.2.0.0 Experimental-2 Releasing March 28th",imageIcon:"news_10.png",date:"March 16, 2026",topic:"ACHSR",index:4},
+{title:"V.2.0.0 Experimental-1 Releasing January 31st",imageIcon:"news_9.png",date:"January 19, 2026",topic:"ACHSR",index:5},
+{title:"Happy New Year from DyymaStudio!",imageIcon:"news_8.png",date:"January 1, 2026",topic:"DyymaStudio",index:6},
+{title:"A Message From DyymaStudio",imageIcon:"news_7.png",date:"November 17, 2025",topic:"DyymaStudio",index:7},
+{title:"v.1.4.0 is Now Coming on July 5th!",imageIcon:"news_6.png",date:"June 28, 2025",topic:"ACHSR",index:8},
+{title:"v1.4.0 is Coming on July 12th!",imageIcon:"news_5.png",date:"May 23, 2025",topic:"ACHSR",index:9},
+{title:"V.1.4.0 Coming Early this Summer",imageIcon:"news_4.png",date:"May 2, 2025",topic:"ACHSR",index:10},
+{title:"v.1.3.0 Trailer Coming Soon",imageIcon:"news_3.png",date:"April 7, 2025",topic:"ACHSR",index:11},
+{title:"A Message From DyymaStudio",imageIcon:"news_2.png",date:"April 4, 2025",topic:"ACHSR",index:12},
+{title:"ACHSR v.1.3.0 Arrives on May 11th",imageIcon:"news_1.png",date:"March 3, 2025",topic:"ACHSR",index:13},
+{title:"Welcome to DyymaStudio Website!",imageIcon:"news_0.png",date:"February 19, 2025",topic:"DyymaStudio",index:14}
 ];
 
 function topicClass(topic) {
@@ -401,27 +370,8 @@ function renderLatestNews() {
     });
 }
 
-const era2Date = new Date("2026-09-08T22:00:00+02:00").getTime();
-
-function updateEra2Countdown() {
-    const now = new Date().getTime();
-    const distance = era2Date - now;
-
-    if (distance <= 0) {
-        document.querySelector(".era2-countdown-box").innerHTML = "<h2>ERA II HAS BEGUN</h2>";
-        return;
-    }
-
-    document.getElementById("era2-days").innerText = Math.floor(distance / (1000*60*60*24));
-    document.getElementById("era2-hours").innerText = Math.floor((distance/(1000*60*60))%24);
-    document.getElementById("era2-minutes").innerText = Math.floor((distance/(1000*60))%60);
-    document.getElementById("era2-seconds").innerText = Math.floor((distance/1000)%60);
-}
-
 document.addEventListener("DOMContentLoaded", () => {
     renderLatestNews();
-    updateEra2Countdown();
-    setInterval(updateEra2Countdown, 1000);
 });
 </script>
 
